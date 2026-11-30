@@ -20,4 +20,5 @@ link to them instead of re-explaining them. Each page covers:
 
 ## Idioms
 
+- [Copy-on-Write (COW)](copy_on_write.md)
 - [Non-Virtual Interface (NVI)](nvi.md)
