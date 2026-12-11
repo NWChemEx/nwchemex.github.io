@@ -23,3 +23,4 @@ link to them instead of re-explaining them. Each page covers:
 - [Copy-on-Write (COW)](copy_on_write.md)
 - [Non-Virtual Interface (NVI)](nvi.md)
 - [Pointer to Implementation (PIMPL)](pimpl.md)
+- [Traits Class](traits_class.md)
