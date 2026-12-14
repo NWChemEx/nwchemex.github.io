@@ -79,7 +79,8 @@ members. In particular:
   data members are already private, so switching to PIMPL later changes
   neither the class's interface nor the code which uses it. It only requires
   recompiling that code. Delaying the decision costs nothing, while making it
-  early pays the costs above in every class which never needed it.
+  early pays the costs above in every class which never needed it (see
+  [YAGNI](../principles/yagni.md)).
 - Do **not** use PIMPL to hide types which already appear in the class's
   interface, or in other public headers of the same library. There is nothing
   left to hide.

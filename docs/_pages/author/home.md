@@ -12,6 +12,7 @@ owned and managed by the NWChemEx GitHub organization.
 - [Conventions](conventions/index.md)
 - [Documenting](documenting/index.md)
 - [Idioms](idioms/index.md)
+- [Design Principles](principles/index.md)
 
 # Information on Architecture and Design
 
