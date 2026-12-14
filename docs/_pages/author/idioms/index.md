@@ -24,3 +24,4 @@ link to them instead of re-explaining them. Each page covers:
 - [Non-Virtual Interface (NVI)](nvi.md)
 - [Pointer to Implementation (PIMPL)](pimpl.md)
 - [Traits Class](traits_class.md)
+- [Type Erasure](type_erasure.md)

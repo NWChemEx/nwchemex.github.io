@@ -86,7 +86,8 @@ members. In particular:
 - Do **not** use PIMPL as a substitute for type erasure. A class which holds
   a value of any type, *e.g.*, `std::any` or `std::function`, also holds a
   pointer to a polymorphic object, but its purpose is to accept many types,
-  not to hide its own state. Design it as type erasure.
+  not to hide its own state. Design it with
+  [type erasure](type_erasure.md).
 
 PluginPlay's first design is an example of using PIMPL too early. Classes
 such as `ModuleInput` and `ModuleResult` held their data in
