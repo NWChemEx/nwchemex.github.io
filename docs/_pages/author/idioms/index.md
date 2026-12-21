@@ -21,6 +21,7 @@ link to them instead of re-explaining them. Each page covers:
 ## Idioms
 
 - [Copy-on-Write (COW)](copy_on_write.md)
+- [Curiously Recurring Template Pattern (CRTP)](crtp.md)
 - [Non-Virtual Interface (NVI)](nvi.md)
 - [Pointer to Implementation (PIMPL)](pimpl.md)
 - [Traits Class](traits_class.md)
