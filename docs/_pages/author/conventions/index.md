@@ -17,3 +17,4 @@ authors.
 - [Doxygen Conventions](doxygen_conventions.md)
 - [reST Conventions](rst_conventions.md)
 - [File Structure](file_structure.md)
+- [Terminology](terminology.md)
