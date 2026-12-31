@@ -24,5 +24,6 @@ link to them instead of re-explaining them. Each page covers:
 - [Curiously Recurring Template Pattern (CRTP)](crtp.md)
 - [Non-Virtual Interface (NVI)](nvi.md)
 - [Pointer to Implementation (PIMPL)](pimpl.md)
+- [Strong Type](strong_type.md)
 - [Traits Class](traits_class.md)
 - [Type Erasure](type_erasure.md)
